@@ -1,0 +1,2679 @@
+{
+  "source": "LCD Handhelds - Digimon Digital Monster Ver. 20th - Digimon - Digimon.png",
+  "source_size": {
+    "width": 864,
+    "height": 1650
+  },
+  "first_transparent_pixel": {
+    "x": 94,
+    "y": 44
+  },
+  "frame_size": {
+    "width": 16,
+    "height": 16
+  },
+  "x_origin": 94,
+  "x_pitch": 20,
+  "rows": [
+    {
+      "index": 0,
+      "y": 44,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_000/walk_0.png",
+          "x": 94,
+          "y": 44,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_000/walk_1.png",
+          "x": 114,
+          "y": 44,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_000/attack.png",
+          "x": 134,
+          "y": 44,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_000/tired.png",
+          "x": 154,
+          "y": 44,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "y": 64,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_001/walk_0.png",
+          "x": 94,
+          "y": 64,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_001/walk_1.png",
+          "x": 114,
+          "y": 64,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_001/attack.png",
+          "x": 134,
+          "y": 64,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_001/tired.png",
+          "x": 154,
+          "y": 64,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "y": 83,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_002/walk_0.png",
+          "x": 94,
+          "y": 83,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_002/walk_1.png",
+          "x": 114,
+          "y": 83,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_002/attack.png",
+          "x": 134,
+          "y": 83,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_002/tired.png",
+          "x": 154,
+          "y": 83,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "y": 103,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_003/walk_0.png",
+          "x": 94,
+          "y": 103,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_003/walk_1.png",
+          "x": 114,
+          "y": 103,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_003/attack.png",
+          "x": 134,
+          "y": 103,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_003/tired.png",
+          "x": 154,
+          "y": 103,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "y": 123,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_004/walk_0.png",
+          "x": 94,
+          "y": 123,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_004/walk_1.png",
+          "x": 114,
+          "y": 123,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_004/attack.png",
+          "x": 134,
+          "y": 123,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_004/tired.png",
+          "x": 154,
+          "y": 123,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "y": 143,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_005/walk_0.png",
+          "x": 94,
+          "y": 143,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_005/walk_1.png",
+          "x": 114,
+          "y": 143,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_005/attack.png",
+          "x": 134,
+          "y": 143,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_005/tired.png",
+          "x": 154,
+          "y": 143,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "y": 163,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_006/walk_0.png",
+          "x": 94,
+          "y": 163,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_006/walk_1.png",
+          "x": 114,
+          "y": 163,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_006/attack.png",
+          "x": 134,
+          "y": 163,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_006/tired.png",
+          "x": 154,
+          "y": 163,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "y": 183,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_007/walk_0.png",
+          "x": 94,
+          "y": 183,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_007/walk_1.png",
+          "x": 114,
+          "y": 183,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_007/attack.png",
+          "x": 134,
+          "y": 183,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_007/tired.png",
+          "x": 154,
+          "y": 183,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "y": 203,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_008/walk_0.png",
+          "x": 94,
+          "y": 203,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_008/walk_1.png",
+          "x": 114,
+          "y": 203,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_008/attack.png",
+          "x": 134,
+          "y": 203,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_008/tired.png",
+          "x": 154,
+          "y": 203,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "y": 223,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_009/walk_0.png",
+          "x": 94,
+          "y": 223,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_009/walk_1.png",
+          "x": 114,
+          "y": 223,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_009/attack.png",
+          "x": 134,
+          "y": 223,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_009/tired.png",
+          "x": 154,
+          "y": 223,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "y": 243,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_010/walk_0.png",
+          "x": 94,
+          "y": 243,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_010/walk_1.png",
+          "x": 114,
+          "y": 243,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_010/attack.png",
+          "x": 134,
+          "y": 243,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_010/tired.png",
+          "x": 154,
+          "y": 243,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "y": 263,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_011/walk_0.png",
+          "x": 94,
+          "y": 263,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_011/walk_1.png",
+          "x": 114,
+          "y": 263,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_011/attack.png",
+          "x": 134,
+          "y": 263,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_011/tired.png",
+          "x": 154,
+          "y": 263,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "y": 283,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_012/walk_0.png",
+          "x": 94,
+          "y": 283,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_012/walk_1.png",
+          "x": 114,
+          "y": 283,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_012/attack.png",
+          "x": 134,
+          "y": 283,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_012/tired.png",
+          "x": 154,
+          "y": 283,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "y": 303,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_013/walk_0.png",
+          "x": 94,
+          "y": 303,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_013/walk_1.png",
+          "x": 114,
+          "y": 303,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_013/attack.png",
+          "x": 134,
+          "y": 303,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_013/tired.png",
+          "x": 154,
+          "y": 303,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "y": 323,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_014/walk_0.png",
+          "x": 94,
+          "y": 323,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_014/walk_1.png",
+          "x": 114,
+          "y": 323,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_014/attack.png",
+          "x": 134,
+          "y": 323,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_014/tired.png",
+          "x": 154,
+          "y": 323,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "y": 343,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_015/walk_0.png",
+          "x": 94,
+          "y": 343,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_015/walk_1.png",
+          "x": 114,
+          "y": 343,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_015/attack.png",
+          "x": 134,
+          "y": 343,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_015/tired.png",
+          "x": 154,
+          "y": 343,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "y": 364,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_016/walk_0.png",
+          "x": 94,
+          "y": 364,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_016/walk_1.png",
+          "x": 114,
+          "y": 364,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_016/attack.png",
+          "x": 134,
+          "y": 364,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_016/tired.png",
+          "x": 154,
+          "y": 364,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "y": 384,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_017/walk_0.png",
+          "x": 94,
+          "y": 384,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_017/walk_1.png",
+          "x": 114,
+          "y": 384,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_017/attack.png",
+          "x": 134,
+          "y": 384,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_017/tired.png",
+          "x": 154,
+          "y": 384,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "y": 404,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_018/walk_0.png",
+          "x": 94,
+          "y": 404,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_018/walk_1.png",
+          "x": 114,
+          "y": 404,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_018/attack.png",
+          "x": 134,
+          "y": 404,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_018/tired.png",
+          "x": 154,
+          "y": 404,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "y": 424,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_019/walk_0.png",
+          "x": 94,
+          "y": 424,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_019/walk_1.png",
+          "x": 114,
+          "y": 424,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_019/attack.png",
+          "x": 134,
+          "y": 424,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_019/tired.png",
+          "x": 154,
+          "y": 424,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "y": 444,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_020/walk_0.png",
+          "x": 94,
+          "y": 444,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_020/walk_1.png",
+          "x": 114,
+          "y": 444,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_020/attack.png",
+          "x": 134,
+          "y": 444,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_020/tired.png",
+          "x": 154,
+          "y": 444,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "y": 464,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_021/walk_0.png",
+          "x": 94,
+          "y": 464,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_021/walk_1.png",
+          "x": 114,
+          "y": 464,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_021/attack.png",
+          "x": 134,
+          "y": 464,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_021/tired.png",
+          "x": 154,
+          "y": 464,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "y": 484,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_022/walk_0.png",
+          "x": 94,
+          "y": 484,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_022/walk_1.png",
+          "x": 114,
+          "y": 484,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_022/attack.png",
+          "x": 134,
+          "y": 484,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_022/tired.png",
+          "x": 154,
+          "y": 484,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "y": 504,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_023/walk_0.png",
+          "x": 94,
+          "y": 504,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_023/walk_1.png",
+          "x": 114,
+          "y": 504,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_023/attack.png",
+          "x": 134,
+          "y": 504,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_023/tired.png",
+          "x": 154,
+          "y": 504,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "y": 524,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_024/walk_0.png",
+          "x": 94,
+          "y": 524,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_024/walk_1.png",
+          "x": 114,
+          "y": 524,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_024/attack.png",
+          "x": 134,
+          "y": 524,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_024/tired.png",
+          "x": 154,
+          "y": 524,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "y": 544,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_025/walk_0.png",
+          "x": 94,
+          "y": 544,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_025/walk_1.png",
+          "x": 114,
+          "y": 544,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_025/attack.png",
+          "x": 134,
+          "y": 544,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_025/tired.png",
+          "x": 154,
+          "y": 544,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "y": 564,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_026/walk_0.png",
+          "x": 94,
+          "y": 564,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_026/walk_1.png",
+          "x": 114,
+          "y": 564,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_026/attack.png",
+          "x": 134,
+          "y": 564,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_026/tired.png",
+          "x": 154,
+          "y": 564,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "y": 584,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_027/walk_0.png",
+          "x": 94,
+          "y": 584,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_027/walk_1.png",
+          "x": 114,
+          "y": 584,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_027/attack.png",
+          "x": 134,
+          "y": 584,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_027/tired.png",
+          "x": 154,
+          "y": 584,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "y": 604,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_028/walk_0.png",
+          "x": 94,
+          "y": 604,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_028/walk_1.png",
+          "x": 114,
+          "y": 604,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_028/attack.png",
+          "x": 134,
+          "y": 604,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_028/tired.png",
+          "x": 154,
+          "y": 604,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "y": 624,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_029/walk_0.png",
+          "x": 94,
+          "y": 624,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_029/walk_1.png",
+          "x": 114,
+          "y": 624,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_029/attack.png",
+          "x": 134,
+          "y": 624,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_029/tired.png",
+          "x": 154,
+          "y": 624,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "y": 644,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_030/walk_0.png",
+          "x": 94,
+          "y": 644,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_030/walk_1.png",
+          "x": 114,
+          "y": 644,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_030/attack.png",
+          "x": 134,
+          "y": 644,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_030/tired.png",
+          "x": 154,
+          "y": 644,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "y": 664,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_031/walk_0.png",
+          "x": 94,
+          "y": 664,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_031/walk_1.png",
+          "x": 114,
+          "y": 664,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_031/attack.png",
+          "x": 134,
+          "y": 664,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_031/tired.png",
+          "x": 154,
+          "y": 664,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "y": 684,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_032/walk_0.png",
+          "x": 94,
+          "y": 684,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_032/walk_1.png",
+          "x": 114,
+          "y": 684,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_032/attack.png",
+          "x": 134,
+          "y": 684,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_032/tired.png",
+          "x": 154,
+          "y": 684,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "y": 704,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_033/walk_0.png",
+          "x": 94,
+          "y": 704,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_033/walk_1.png",
+          "x": 114,
+          "y": 704,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_033/attack.png",
+          "x": 134,
+          "y": 704,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_033/tired.png",
+          "x": 154,
+          "y": 704,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "y": 724,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_034/walk_0.png",
+          "x": 94,
+          "y": 724,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_034/walk_1.png",
+          "x": 114,
+          "y": 724,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_034/attack.png",
+          "x": 134,
+          "y": 724,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_034/tired.png",
+          "x": 154,
+          "y": 724,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "y": 744,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_035/walk_0.png",
+          "x": 94,
+          "y": 744,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_035/walk_1.png",
+          "x": 114,
+          "y": 744,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_035/attack.png",
+          "x": 134,
+          "y": 744,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_035/tired.png",
+          "x": 154,
+          "y": 744,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "y": 764,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_036/walk_0.png",
+          "x": 94,
+          "y": 764,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_036/walk_1.png",
+          "x": 114,
+          "y": 764,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_036/attack.png",
+          "x": 134,
+          "y": 764,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_036/tired.png",
+          "x": 154,
+          "y": 764,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "y": 784,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_037/walk_0.png",
+          "x": 94,
+          "y": 784,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_037/walk_1.png",
+          "x": 114,
+          "y": 784,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_037/attack.png",
+          "x": 134,
+          "y": 784,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_037/tired.png",
+          "x": 154,
+          "y": 784,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "y": 804,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_038/walk_0.png",
+          "x": 94,
+          "y": 804,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_038/walk_1.png",
+          "x": 114,
+          "y": 804,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_038/attack.png",
+          "x": 134,
+          "y": 804,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_038/tired.png",
+          "x": 154,
+          "y": 804,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "y": 824,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_039/walk_0.png",
+          "x": 94,
+          "y": 824,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_039/walk_1.png",
+          "x": 114,
+          "y": 824,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_039/attack.png",
+          "x": 134,
+          "y": 824,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_039/tired.png",
+          "x": 154,
+          "y": 824,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "y": 844,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_040/walk_0.png",
+          "x": 94,
+          "y": 844,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_040/walk_1.png",
+          "x": 114,
+          "y": 844,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_040/attack.png",
+          "x": 134,
+          "y": 844,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_040/tired.png",
+          "x": 154,
+          "y": 844,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "y": 864,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_041/walk_0.png",
+          "x": 94,
+          "y": 864,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_041/walk_1.png",
+          "x": 114,
+          "y": 864,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_041/attack.png",
+          "x": 134,
+          "y": 864,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_041/tired.png",
+          "x": 154,
+          "y": 864,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "y": 884,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_042/walk_0.png",
+          "x": 94,
+          "y": 884,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_042/walk_1.png",
+          "x": 114,
+          "y": 884,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_042/attack.png",
+          "x": 134,
+          "y": 884,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_042/tired.png",
+          "x": 154,
+          "y": 884,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "y": 904,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_043/walk_0.png",
+          "x": 94,
+          "y": 904,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_043/walk_1.png",
+          "x": 114,
+          "y": 904,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_043/attack.png",
+          "x": 134,
+          "y": 904,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_043/tired.png",
+          "x": 154,
+          "y": 904,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "y": 924,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_044/walk_0.png",
+          "x": 94,
+          "y": 924,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_044/walk_1.png",
+          "x": 114,
+          "y": 924,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_044/attack.png",
+          "x": 134,
+          "y": 924,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_044/tired.png",
+          "x": 154,
+          "y": 924,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "y": 944,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_045/walk_0.png",
+          "x": 94,
+          "y": 944,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_045/walk_1.png",
+          "x": 114,
+          "y": 944,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_045/attack.png",
+          "x": 134,
+          "y": 944,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_045/tired.png",
+          "x": 154,
+          "y": 944,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "y": 964,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_046/walk_0.png",
+          "x": 94,
+          "y": 964,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_046/walk_1.png",
+          "x": 114,
+          "y": 964,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_046/attack.png",
+          "x": 134,
+          "y": 964,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_046/tired.png",
+          "x": 154,
+          "y": 964,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "y": 984,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_047/walk_0.png",
+          "x": 94,
+          "y": 984,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_047/walk_1.png",
+          "x": 114,
+          "y": 984,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_047/attack.png",
+          "x": 134,
+          "y": 984,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_047/tired.png",
+          "x": 154,
+          "y": 984,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "y": 1004,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_048/walk_0.png",
+          "x": 94,
+          "y": 1004,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_048/walk_1.png",
+          "x": 114,
+          "y": 1004,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_048/attack.png",
+          "x": 134,
+          "y": 1004,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_048/tired.png",
+          "x": 154,
+          "y": 1004,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "y": 1024,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_049/walk_0.png",
+          "x": 94,
+          "y": 1024,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_049/walk_1.png",
+          "x": 114,
+          "y": 1024,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_049/attack.png",
+          "x": 134,
+          "y": 1024,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_049/tired.png",
+          "x": 154,
+          "y": 1024,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "y": 1044,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_050/walk_0.png",
+          "x": 94,
+          "y": 1044,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_050/walk_1.png",
+          "x": 114,
+          "y": 1044,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_050/attack.png",
+          "x": 134,
+          "y": 1044,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_050/tired.png",
+          "x": 154,
+          "y": 1044,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "y": 1064,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_051/walk_0.png",
+          "x": 94,
+          "y": 1064,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_051/walk_1.png",
+          "x": 114,
+          "y": 1064,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_051/attack.png",
+          "x": 134,
+          "y": 1064,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_051/tired.png",
+          "x": 154,
+          "y": 1064,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "y": 1084,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_052/walk_0.png",
+          "x": 94,
+          "y": 1084,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_052/walk_1.png",
+          "x": 114,
+          "y": 1084,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_052/attack.png",
+          "x": 134,
+          "y": 1084,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_052/tired.png",
+          "x": 154,
+          "y": 1084,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "y": 1104,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_053/walk_0.png",
+          "x": 94,
+          "y": 1104,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_053/walk_1.png",
+          "x": 114,
+          "y": 1104,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_053/attack.png",
+          "x": 134,
+          "y": 1104,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_053/tired.png",
+          "x": 154,
+          "y": 1104,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "y": 1124,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_054/walk_0.png",
+          "x": 94,
+          "y": 1124,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_054/walk_1.png",
+          "x": 114,
+          "y": 1124,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_054/attack.png",
+          "x": 134,
+          "y": 1124,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_054/tired.png",
+          "x": 154,
+          "y": 1124,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "y": 1144,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_055/walk_0.png",
+          "x": 94,
+          "y": 1144,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_055/walk_1.png",
+          "x": 114,
+          "y": 1144,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_055/attack.png",
+          "x": 134,
+          "y": 1144,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_055/tired.png",
+          "x": 154,
+          "y": 1144,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "y": 1164,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_056/walk_0.png",
+          "x": 94,
+          "y": 1164,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_056/walk_1.png",
+          "x": 114,
+          "y": 1164,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_056/attack.png",
+          "x": 134,
+          "y": 1164,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_056/tired.png",
+          "x": 154,
+          "y": 1164,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "y": 1184,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_057/walk_0.png",
+          "x": 94,
+          "y": 1184,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_057/walk_1.png",
+          "x": 114,
+          "y": 1184,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_057/attack.png",
+          "x": 134,
+          "y": 1184,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_057/tired.png",
+          "x": 154,
+          "y": 1184,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "y": 1203,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_058/walk_0.png",
+          "x": 94,
+          "y": 1203,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_058/walk_1.png",
+          "x": 114,
+          "y": 1203,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_058/attack.png",
+          "x": 134,
+          "y": 1203,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_058/tired.png",
+          "x": 154,
+          "y": 1203,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "y": 1224,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_059/walk_0.png",
+          "x": 94,
+          "y": 1224,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_059/walk_1.png",
+          "x": 114,
+          "y": 1224,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_059/attack.png",
+          "x": 134,
+          "y": 1224,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_059/tired.png",
+          "x": 154,
+          "y": 1224,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "y": 1244,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_060/walk_0.png",
+          "x": 94,
+          "y": 1244,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_060/walk_1.png",
+          "x": 114,
+          "y": 1244,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_060/attack.png",
+          "x": 134,
+          "y": 1244,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_060/tired.png",
+          "x": 154,
+          "y": 1244,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "y": 1264,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_061/walk_0.png",
+          "x": 94,
+          "y": 1264,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_061/walk_1.png",
+          "x": 114,
+          "y": 1264,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_061/attack.png",
+          "x": 134,
+          "y": 1264,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_061/tired.png",
+          "x": 154,
+          "y": 1264,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "y": 1284,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_062/walk_0.png",
+          "x": 94,
+          "y": 1284,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_062/walk_1.png",
+          "x": 114,
+          "y": 1284,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_062/attack.png",
+          "x": 134,
+          "y": 1284,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_062/tired.png",
+          "x": 154,
+          "y": 1284,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "y": 1304,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_063/walk_0.png",
+          "x": 94,
+          "y": 1304,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_063/walk_1.png",
+          "x": 114,
+          "y": 1304,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_063/attack.png",
+          "x": 134,
+          "y": 1304,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_063/tired.png",
+          "x": 154,
+          "y": 1304,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "y": 1324,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_064/walk_0.png",
+          "x": 94,
+          "y": 1324,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_064/walk_1.png",
+          "x": 114,
+          "y": 1324,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_064/attack.png",
+          "x": 134,
+          "y": 1324,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_064/tired.png",
+          "x": 154,
+          "y": 1324,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "y": 1344,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_065/walk_0.png",
+          "x": 94,
+          "y": 1344,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_065/walk_1.png",
+          "x": 114,
+          "y": 1344,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_065/attack.png",
+          "x": 134,
+          "y": 1344,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_065/tired.png",
+          "x": 154,
+          "y": 1344,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "y": 1364,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_066/walk_0.png",
+          "x": 94,
+          "y": 1364,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_066/walk_1.png",
+          "x": 114,
+          "y": 1364,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_066/attack.png",
+          "x": 134,
+          "y": 1364,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_066/tired.png",
+          "x": 154,
+          "y": 1364,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "y": 1384,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_067/walk_0.png",
+          "x": 94,
+          "y": 1384,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_067/walk_1.png",
+          "x": 114,
+          "y": 1384,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_067/attack.png",
+          "x": 134,
+          "y": 1384,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_067/tired.png",
+          "x": 154,
+          "y": 1384,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "y": 1404,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_068/walk_0.png",
+          "x": 94,
+          "y": 1404,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_068/walk_1.png",
+          "x": 114,
+          "y": 1404,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_068/attack.png",
+          "x": 134,
+          "y": 1404,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_068/tired.png",
+          "x": 154,
+          "y": 1404,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "y": 1424,
+      "frames": [
+        {
+          "name": "walk_0",
+          "file": "digimon_069/walk_0.png",
+          "x": 94,
+          "y": 1424,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "walk_1",
+          "file": "digimon_069/walk_1.png",
+          "x": 114,
+          "y": 1424,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "attack",
+          "file": "digimon_069/attack.png",
+          "x": 134,
+          "y": 1424,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "name": "tired",
+          "file": "digimon_069/tired.png",
+          "x": 154,
+          "y": 1424,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    }
+  ]
+}

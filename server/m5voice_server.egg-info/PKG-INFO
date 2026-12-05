@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: m5voice-server
+Version: 0.1.0
+Summary: FastAPI WebSocket server for M5Stack StickS3 voice-control MVP
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: httpx>=0.28.0
+Requires-Dist: openai>=2.0.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: tos>=2.8.0
+Requires-Dist: uvicorn[standard]>=0.30.0

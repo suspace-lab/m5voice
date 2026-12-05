@@ -1,0 +1,47 @@
+name: firmware
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install PlatformIO
+        run: pip install --upgrade platformio
+
+      - name: Build StickS3 firmware
+        run: pio run -d firmware
+
+      - name: Collect binary
+        run: |
+          mkdir -p dist
+          cp firmware/.pio/build/*/firmware.bin dist/m5voice-sticks3.bin
+          sha256sum dist/m5voice-sticks3.bin > dist/SHA256SUMS.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m5voice-firmware
+          path: dist/*
+
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            dist/m5voice-sticks3.bin
+            dist/SHA256SUMS.txt

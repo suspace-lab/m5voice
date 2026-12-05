@@ -1,0 +1,13 @@
+pyproject.toml
+app/__init__.py
+app/agent.py
+app/asr.py
+app/audio.py
+app/llm.py
+app/main.py
+app/tos_store.py
+m5voice_server.egg-info/PKG-INFO
+m5voice_server.egg-info/SOURCES.txt
+m5voice_server.egg-info/dependency_links.txt
+m5voice_server.egg-info/requires.txt
+m5voice_server.egg-info/top_level.txt

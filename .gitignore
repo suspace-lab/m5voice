@@ -1,0 +1,9 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+server/.env
+
+.pio/
+firmware/src/secrets.h
+.DS_Store
